@@ -258,7 +258,7 @@ font-weight: 900;
     align-self: flex-end;
     width: 28.125rem;
  }
-.nav .links ul{
+/* .nav .links ul{
     display: flex;
     flex-direction: row;
     width: 53.125rem;
@@ -267,7 +267,7 @@ font-weight: 900;
     justify-content: flex-start;
     align-items: flex-end;
       font-family: "Open Sans", sans-serif;
-}
+} */
 .nav .links ul li{
       font-family: "Open Sans", sans-serif;
 font-weight: 600;
